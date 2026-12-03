@@ -1,0 +1,194 @@
+@font-face {
+  font-family: "Zhubiaoti";
+  src: url("ziti/zhubiaoti.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fubiaoti";
+  src: url("ziti/fubiaoti.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+
+:root {
+  --zhise: #FFFCEF;
+  --zise: #294234;
+  --yejiaodise: #bcb287;
+  --tuzhuse: #294234;
+  --fengexianse: #d7b933;
+  --yemiankuan: 1200px;
+  --yuedukuan: 720px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--zhise);
+  color: var(--zise);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1, h2, h3, p, figure {
+  margin: 0;
+}
+
+h1 {
+  font: 400 clamp(3rem, 7vw, 5.5rem) / 1.1364 "Zhubiaoti", sans-serif;
+  letter-spacing: -.035em;
+}
+
+h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1667;
+  letter-spacing: -.04em;
+}
+
+h3 {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+h3 + p {
+  margin-top: 8px;
+}
+
+p + p {
+  margin-top: 12px;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: .2em;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+
+.yemian {
+  width: min(calc(100% - 64px), var(--yemiankuan));
+  margin-inline: auto;
+}
+
+.yeshou {
+  padding-top: clamp(32px, 8vw, 100px);
+}
+
+
+.shoupingwenzi {
+  margin-top: clamp(20px, 4vw, 36px);
+}
+
+.kecheng {
+  margin-bottom: 8px;
+}
+
+.shoupingfuti {
+  max-width: var(--yuedukuan);
+  margin-top: 16px;
+  font: 600 1.375rem / 1.75rem "Fubiaoti", sans-serif;
+}
+
+
+.daohang {
+  margin-top: 24px;
+}
+
+.daohang a {
+  text-decoration: underline;
+}
+
+.daohang ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 16px;
+}
+
+
+.shoutu,
+.futu img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.futu {
+  max-width: 720px;
+  margin-top: 24px;
+}
+
+figcaption {
+  margin-top: 8px;
+  color: var(--tuzhuse);
+  font-size: .75rem;
+  line-height: 1rem;
+}
+
+
+.zhangjie {
+  padding-block: 32px 40px;
+  border-top: 1px solid var(--fengexianse);
+  scroll-margin-top: 20px;
+}
+
+.zhangjie h2 {
+  margin-bottom: 24px;
+}
+
+.zhangjie p {
+  max-width: var(--yuedukuan);
+}
+
+.wenzizu {
+  margin-top: 24px;
+}
+
+.zhishidengliebiao {
+  max-width: 430px;
+  padding: 0;
+  margin: 12px 0;
+  list-style: none;
+}
+
+.zhishidengliebiao li {
+  padding-block: 6px;
+}
+
+
+.yejiao {
+  background: var(--yejiaodise);
+  padding-block: 24px 32px;
+  font-size: .875rem;
+  line-height: 1.25rem;
+}
+
+.yejiao p + p {
+  margin-top: 4px;
+}
+
+.yejiao a {
+  font-weight: 700;
+}
+
+
+@media (max-width: 720px) {
+  .yemian {
+    width: calc(100% - 32px);
+  }
+
+  .zhangjie {
+    padding-block: 24px 32px;
+  }
+}
